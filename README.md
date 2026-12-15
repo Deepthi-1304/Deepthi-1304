@@ -15,7 +15,7 @@ Cloud & DevOps engineer in Toronto, working with Azure, Kubernetes, Terraform an
 - Microsoft Azure Fundamentals (AZ-900)
 
 ## Featured project
-**[azure-payments-platform](https://github.com/Deepthi-1304/azure-payments-platform)**: a personal lab. An idempotent payments API on AKS, built with Terraform modules, Helm, workload identity and Key Vault, with a private PostgreSQL database, GitHub Actions CI, alerts and runbooks. I deployed it on my own Azure subscription and documented what I verified and what I didn't.
+**[azure-payments-platform](https://github.com/Deepthi-1304/azure-payments-platform)**: a personal lab. An idempotent payments API on AKS, built with Terraform modules, Helm, workload identity and Key Vault, with a private PostgreSQL database, a GitHub Actions pipeline that tests, builds, deploys and smoke-tests each tagged release, alerts and runbooks. I deployed it on my own Azure subscription and documented what I verified and what I didn't.
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/deepthi-janarthanan/)
